@@ -109,6 +109,7 @@ discussion on personal projects.
   [2026-11-29],
   [2026-11-30],
   [2026-12-01],
+  [2026-12-02],
 )
 #let report-list = for report in reports {
   [- #link("./" + report.text + ".html", report)]
