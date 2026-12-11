@@ -1,3 +1,14 @@
+bird-2014:
+  type: book
+  title: "Thinking functionally with Haskell"
+  author:
+    name: Bird
+    given-name: Richard
+  date: 2014
+  publisher: "Cambridge University Press"
+  serial-number:
+    doi: "10.1017/CBO9781316092415"
+
 smullyan-1985:
   type: book
   title: "To Mock a Mockingbird: and Other Logic Puzzles"
