@@ -1,3 +1,14 @@
+lipovaca-2011:
+  type: book
+  title: "Learn You a Haskell for Great Good!"
+  author:
+    name: Lipovača
+    given-name: Miran
+  date: 2011
+  publisher: "No Starch Press"
+  serial-number:
+    isbn: 9781593272838
+
 bird-2014:
   type: book
   title: "Thinking functionally with Haskell"
