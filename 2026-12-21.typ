@@ -25,9 +25,9 @@ Once I was done with that, I, as per the usual, read through the chapter notes.
 These often times reveal to me some must-read publication or book that happens
 to be just advanced enough that it proves challenging to me but not impossible.
 
-This time I got a book on the algebra of programming, which I'll read at some
-point in the future, and Wadler's paper on free theorems. This I had already
-come across before, so I thought it was high time to take notes on it.
+This time I got @bird-etal-1997, which I'll read at some point in the future,
+and @wadler-1989. This latter one I had already come across before, so I thought
+it was high time to take notes on it.
 
 That has taken up the rest of the day. I've finished taking notes on Section 1,
 and almost finished them on Section 2. This will likely end up taking the rest
@@ -37,8 +37,8 @@ of the three days I allocated to functional programming work.
 None.
 
 = Plan for the week
-I expect to keep working on taking notes on the paper tomorrow. The insights are
-nice and I believe I got the idea and a bit of a categorical generalization that
-uses higher-ranked types, but I have no proper formal proof.
+I expect to keep working on taking notes on @wadler-1989 tomorrow. The insights
+are nice and I believe I got the idea and a bit of a categorical generalization
+that uses higher-ranked types, but I have no proper formal proof.
 
 #bibliography("bib.yaml")

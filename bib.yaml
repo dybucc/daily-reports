@@ -1,3 +1,16 @@
+bird-etal-1997:
+  type: book
+  title: "Algebra of programming"
+  author:
+    - name: Bird
+      given-name: Richard
+    - name: de Moor
+      given-name: Oege
+  date: 1997
+  publisher: "Prentice-Hall, Inc"
+  serial-number:
+    isbn: 013507245X
+
 wadler-1989:
   type: article
   title: "Theorems for free!"
