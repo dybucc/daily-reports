@@ -1,3 +1,18 @@
+wadler-1989:
+  type: article
+  title: "Theorems for free!"
+  author:
+    name: Wadler
+    given-name: Philip
+  date: 1989
+  parent:
+    type: proceedings
+    title: "Proceedings of the Fourth International Conference on Functional Programming Languages and Computer Architecture"
+    publisher: "Association for Computing Machinery"
+  page-range: 347-359
+  serial-number:
+    doi: "10.1145/99370.99404"
+
 lipovaca-2011:
   type: book
   title: "Learn You a Haskell for Great Good!"
